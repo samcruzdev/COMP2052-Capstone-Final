@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* ponytail: preflight strips native control styling; restore a plain-HTML look once here instead of per element */
+@layer base {
+  body {
+    @apply p-4 font-sans text-sm text-gray-900;
+  }
+  hr {
+    @apply my-3 border-gray-300;
+  }
+  button {
+    @apply cursor-pointer rounded-sm border border-gray-400 bg-gray-100 px-2 py-0.5 hover:bg-gray-200 active:bg-gray-300 disabled:cursor-default disabled:opacity-50;
+  }
+  input {
+    @apply rounded-sm border border-gray-400 bg-white px-1 py-0.5;
+  }
+}
